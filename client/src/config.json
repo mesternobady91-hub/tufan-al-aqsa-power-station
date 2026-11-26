@@ -1,14 +1,28 @@
 {
   "projectName": "محطة طوفان الأقصى للكهرباء",
   "projectDescription": "نظام إدارة محطة الكهرباء",
-  "androidVersion": "2.2.0",
-  "desktopVersion": "2.2.0",
-  "lastUpdateDate": "2026-11-15",
+  "androidVersion": "2.3.0",
+  "desktopVersion": "2.3.0",
+  "lastUpdateDate": "2026-11-26",
   "androidDownloadLink": "/powerflow-release.apk",
-  "desktopDownloadLink": "https://github.com/mesternobady91-hub/tufan-al-aqsa-power-station/releases/download/v2.2.0/PowerFlow-Setup-1.4.0.exe",
+  "desktopDownloadLink": "https://github.com/mesternobady91-hub/tufan-al-aqsa-power-station/releases/download/v2.3.0/PowerFlow-Setup-1.4.0.exe",
   "copyrightYear": 2026,
   "copyrightText": "جميع الحقوق محفوظة © محطة طوفان الأقصى للكهرباء",
   "updatesLog": [
+    {
+      "id": 21,
+      "version": "2.3.0",
+      "date": "2026-11-26",
+      "title": "إصدار رئيسي موحد v2.3.0 (تحسين الأداء والتقارير للكمبيوتر والأندرويد)",
+      "description": "إصدار وتجهيز تحديث رئيسي شامل لنظامي الكمبيوتر (Windows) والأندرويد يشتمل على تحسين استهلاك بيانات Supabase، وإلغاء الاستعلامات المتكررة، واعتماد دوال التقارير التاريخية الموحدة (SSoT RPCs).",
+      "features": [
+        "تحديث وتطوير الملف التنفيذي المعتمد لنسخة الكمبيوتر (Desktop Windows EXE v2.3.0)",
+        "تحديث وتطوير الملف التنفيذي المعتمد لنسخة الأندرويد (Android APK v2.3.0)",
+        "تحسين استهلاك البيانات والشبكة مع Supabase وإلغاء الاستعلامات الدورية الزائدة لسرعة أعلى",
+        "اعتماد دوال التقارير التاريخية الموحدة (SSoT Historical Reporting RPCs) لدقة وموثوقية أعلى في التقارير",
+        "تحديث وتعميم شارات ورقم الإصدار المعتمد v2.3.0 على جميع صفحات وواجهات النظام"
+      ]
+    },
     {
       "id": 20,
       "version": "2.2.0",
