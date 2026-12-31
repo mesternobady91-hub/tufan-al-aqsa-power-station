@@ -1,14 +1,29 @@
 {
   "projectName": "محطة طوفان الأقصى للكهرباء",
   "projectDescription": "نظام إدارة محطة الكهرباء",
-  "androidVersion": "2.3.0",
-  "desktopVersion": "2.3.0",
-  "lastUpdateDate": "2026-11-26",
+  "androidVersion": "2.4.0",
+  "desktopVersion": "2.4.0",
+  "lastUpdateDate": "2026-12-31",
   "androidDownloadLink": "/powerflow-release.apk",
-  "desktopDownloadLink": "https://github.com/mesternobady91-hub/tufan-al-aqsa-power-station/releases/download/v2.3.0/PowerFlow-Setup-1.4.0.exe",
+  "desktopDownloadLink": "https://github.com/mesternobady91-hub/tufan-al-aqsa-power-station/releases/download/v2.4.0/PowerFlow-Setup-1.4.0.exe",
   "copyrightYear": 2026,
   "copyrightText": "جميع الحقوق محفوظة © محطة طوفان الأقصى للكهرباء",
   "updatesLog": [
+    {
+      "id": 22,
+      "version": "2.4.0",
+      "date": "2026-12-31",
+      "title": "إصدار رئيسي موحد v2.4.0 (تحسين المزامنة والاعتمادية للكمبيوتر والأندرويد)",
+      "description": "إصدار وتجهيز تحديث رئيسي شامل لنظامي الكمبيوتر (Windows) والأندرويد يشتمل على تحسين استقرار المزامنة الفورية، وضبط استيراد إكسل والمعاينة، وحفظ دليل المستخدمين وصلاحيات المحاسب.",
+      "features": [
+        "تحديث وتطوير الملف التنفيذي المعتمد لنسخة الكمبيوتر (Desktop Windows EXE v2.4.0)",
+        "تحديث وتطوير الملف التنفيذي المعتمد لنسخة الأندرويد (Android APK v2.4.0)",
+        "تحسين حفظ ومزامنة دليل المستخدمين والصلاحيات عبر إعادة التشغيل",
+        "إصلاح وضبط فحص التكرارات في استيراد إكسل مع معاينة الفواتير والرسائل",
+        "استعادة وتحسين ظهور طلبات التوريد والمزامنة اللحظية للمحاسب",
+        "تحديث وتعميم شارات ورقم الإصدار المعتمد v2.4.0 على جميع صفحات وواجهات النظام"
+      ]
+    },
     {
       "id": 21,
       "version": "2.3.0",
